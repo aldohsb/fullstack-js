@@ -1,0 +1,1288 @@
+﻿# 200 proyek 
+
+buatkan panduan dan file lengkap proyek di bawah ini, 
+judul 
+
+
+lengkapi code dengan banyak komentar untuk menjelaskan setiap baris code untuk belajar.
+sertakan pembahasan pelajaran teknik yang dibahas di atas, pembahasan level beginner, pakai bahasa awam.
+proyek jangan terlalu rumit, yang simple saja, fokuskan pelajaran teknik yang disebutkan diatas
+
+UI/UX standart profesional, designer grade.
+Terapkan modular programming, dan setiap file di tulis di masing-masing artifact agar mudah di copy.
+gunakan syntax code terbaru 2025, jangan pakai yang sudah deprecated.
+sertakan code bash touch mkdir untuk membuat struktur file.
+tidak usah pakai demo tampilan, tidak usah pakai README.MD
+
+---
+bagi proyek menjadi beberapa part per milestone penting, tapi setiap part bisa langsung di lihat hasilnya, agar segera bisa di fix  kalau ada error, kemudian lanjut dengan edit part selanjutnya di chat berikutnya.
+---
+
+buatkan simulasi revisi fitur dan tampilan oleh client, yang minor saja
+sertakan solusinya tapi jangan dalam bentuk file yang diubah semua, tapi berikan panduan saja bagian mana yang harus diubah, baris berapa, file mana saja yang harus di-edit, atau ditambah atau di-delete dengan pembahasan lengkap
+
+buatkan 1 simulasi revisi fitur oleh client, yang agak besar tapi tidak sampai merubah signifikan proyek awalnya
+sertakan solusinya tapi jangan dalam bentuk file yang diubah semua, tapi berikan panduan saja bagian mana yang harus diubah, baris berapa, file mana saja yang harus di-edit, atau ditambah atau di-delete dengan pembahasan lengkap
+
+
+## html + css + vanilla js (proyek 1–30)
+
+1. "zen tasker" – to‑do list interaktif bertema "japanese zen garden" (batu kerikil, warna pastel hijau daun).
+
+   teknologi:" html, css, vanilla js
+   teknik:" dom crud, localstorage, filter task.
+
+2. "aurora slider" – carousel gambar bertema "nordic aurora" (gradasi biru‑ungu es).
+
+   teknologi:" html, css, js
+   teknik:" setinterval, responsive images.
+
+3. "rainforest weather" – widget cuaca dummy bertema "hutan tropis" (ikon hewan, warna hijau lembap).
+
+   teknologi:" html, css, js
+   teknik:" template literal, modular fetch mock.
+
+4. "retrocalc 80s" – kalkulator bertema "arcade retro neon" (font pixel, efek glow).
+
+   teknologi:" html, css, js
+   teknik:" event delegation, keyboard support.
+
+5. "quiz carnival" – aplikasi kuis bertema "festival karnaval" (warna cerah, ilustrasi confetti).
+
+   teknologi:" html, css, js
+   teknik:" state management sederhana, progress bar.
+
+6. "countdown sakura" – countdown peluncuran event bertema "bunga sakura jepang" (pink gradien, animasi kelopak).
+
+   teknologi:" html, css, js
+   teknik:" date api, interval.
+
+7. "modal noir" – modal popup bertema "film noir" (hitam putih, bayangan dramatis).
+
+   teknologi:" html, css, js
+   teknik:" focus trap, esc close.
+
+8. "drag dune gallery" – galeri drag & drop bertema "padang pasir dune" (tone pasir, efek angin).
+
+   teknologi:" html, css, js
+   teknik:" drag and drop api.
+
+9. "markdown streetart" – previewer markdown bertema "graffiti street art" (tekstur tembok, font spray).
+
+   teknologi:" html, css, js
+   teknik:" parsing sederhana, sanitasi.
+
+10. "tip barista" – kalkulator tip bertema "kedai kopi modern" (palet coklat latte, ilustrasi beans).
+
+    teknologi:" html, css, js
+    teknik:" form validation, number formatting.
+
+11. "currency safari" – konversi mata uang dummy bertema "african safari" (ikon hewan savana).
+
+    teknologi:" html, css, js
+    teknik:" modularisasi, input masks.
+
+12. "sticky ocean notes" – catatan tempel bertema "lautan tropis" (biru toska, ilustrasi karang).
+
+    teknologi:" html, css, js
+    teknik:" localstorage, drag positioning.
+
+13. "pomodoro bonsai" – timer fokus bertema "taman bonsai minimalist".
+
+    teknologi:" html, css, js
+    teknik:" timer, notifikasi browser.
+
+14. "unit converter bauhaus" – konverter satuan bertema "bauhaus modernist" (geometri primer merah-kuning-biru).
+
+    teknologi:" html, css, js
+    teknik:" modular utilities.
+
+15. "color picker vaporwave" – color picker bertema "vaporwave pastel" (pink ungu retro‑futuristik).
+
+    teknologi:" html, css, js
+    teknik:" hsl/hex transform, clipboard api.
+
+16. "expense tracker farmer" – pelacak pengeluaran bertema "farmers market" (ikon buah sayur, hijau natural).
+
+    teknologi:" html, css, js
+    teknik:" array ops, persistensi localstorage.
+
+17. "recipe finder k‑pop" – pencari resep (json lokal) bertema "k‑pop candy color" (palet bubblegum, icon musik).
+
+    teknologi:" html, css, js
+    teknik:" filter & debouncing.
+
+18. "shortcut cyberpunk" – overlay shortcut keyboard bertema "cyberpunk city" (neon biru magenta, latar malam kota).
+
+    teknologi:" html, css, js
+    teknik:" keyboard events, aria live regions.
+
+19. "lazyload arctic" – lazy loading gambar bertema "arctic glacier" (biru putih es, efek kabut dingin).
+
+    teknologi:" html, css, js
+    teknik:" intersectionobserver, loading="lazy".
+
+20. "form validator steampunk" – validasi form bertema "steampunk brass" (gear icon, palet tembaga).
+
+    teknologi:" html, css, js
+    teknik:" regex, error messaging.
+
+21. "audio jazz lounge" – pemutar musik lokal bertema "jazz lounge 1950s" (palet smoky brown, ikon saxophone).
+
+    teknologi:" html, css, js
+    teknik:" audio api, playlist state.
+
+22. "memory pixelart" – permainan memory bertema "8‑bit pixel arcade".
+
+    teknologi:" html, css, js
+    teknik:" state game, shuffle algoritma.
+
+23. "tic tac sushi" – tic tac toe bertema "sushi bar" (ikon nigiri, background tatami).
+
+    teknologi:" html, css, js
+    teknik:" kondisi menang, ai minimax opsional.
+
+24. "watchlist cinema noir" – daftar film favorit bertema "classic cinema" (sepia film grain).
+
+    teknologi:" html, css, js
+    teknik:" crud localstorage.
+
+25. "gif festival search" – pencarian gif dummy bertema "music festival" (palet glow stick, animasi lampu panggung).
+
+    teknologi:" html, css, js
+    teknik:" throttling, loading states.
+
+26. "clipboard origami" – manajer clipboard bertema "origami jepang" (pattern kertas lipat).
+
+    teknologi:" html, css, js
+    teknik:" clipboard api, copy feedback.
+
+27. "password glacier" – generator password bertema "ice glacier blue".
+
+    teknologi:" html, css, js
+    teknik:" rng, constraints, strength meter.
+
+28. "news desert reader" – pembaca berita json bertema "desert mirage" (tone pasir, efek panas).
+
+    teknologi:" html, css, js
+    teknik:" pagination sederhana.
+
+29. "kanban neon jungle" – kanban board lokal bertema "neon rainforest".
+
+    teknologi:" html, css, js
+    teknik:" drag & drop api, column state.
+
+30. "qr carnival glow" – generator qr code bertema "street carnival neon".
+
+    teknologi:" html, css, js
+    teknik:" canvas, library integrasi.
+
+---
+
+## tailwind / bootstrap ui (proyek 31–50)
+
+31. "tailwind aurora landing" – landing page modern bertema "aurora sky" (gradient hijau ungu lembut).
+
+    teknologi:" html, tailwindcss
+    teknik:" utility-first responsive.
+
+32. "bootstrap café blog" – blog multi kolom bertema "european café" (palet coklat cream, serif elegant).
+
+    teknologi:" html, bootstrap
+    teknik:" grid system, components.
+
+33. "minimalist navbar glass" – responsive navbar bertema "glassmorphism minimalist".
+
+    teknologi:" html, tailwind
+    teknik:" mobile-first collapse.
+
+34. "pricing sunset" – pricing table bertema "sunset beach" (gradien oranye pink).
+
+    teknologi:" html, tailwind
+    teknik:" flex/grid, hover highlight.
+
+35. "login nordic ice" – form login bertema "nordic ice blue".
+
+    teknologi:" html, bootstrap
+    teknik:" validation ui.
+
+36. "dashboard cyber grid" – dashboard skeleton bertema "cyber grid neon".
+
+    teknologi:" html, tailwind
+    teknik:" css grid, sticky sidebar.
+
+37. "product cards artdeco" – kartu produk bertema "art deco glam" (palet emas-hitam, pattern geometri).
+
+    teknologi:" html, bootstrap
+    teknik:" card & modal.
+
+38. "timeline vintage" – progress steps bertema "vintage newspaper" (warna sepia, font serif klasik).
+
+    teknologi:" html, tailwind
+    teknik:" pseudo-elements.
+
+39. "testimonial tropical" – slider testimoni bertema "tropical island" (warna toska, ilustrasi daun kelapa).
+
+    teknologi:" html, bootstrap
+    teknik:" carousel component.
+
+40. "admin table monochrome" – tabel admin bertema "monochrome elegant".
+
+    teknologi:" html, tailwind
+    teknik:" sticky header, zebra rows.
+
+41. "email retro stamp" – template email bertema "retro postal stamp".
+
+    teknologi:" html, inline css
+    teknik:" email-safe css.
+
+42. "product detail zen clay" – halaman produk bertema "japanese clay minimal".
+
+    teknologi:" html, tailwind
+    teknik:" gallery responsive.
+
+43. "checkout pop art" – stepper checkout bertema "pop art comic" (warna primer mencolok).
+
+    teknologi:" html, bootstrap
+    teknik:" multi-step form.
+
+44. "analytics crystal" – kpi card bertema "crystal glass" (efek kaca, gradient lembut).
+
+    teknologi:" html, tailwind
+    teknik:" stats design, hover states.
+
+45. "blog noir page" – halaman artikel bertema "paris midnight noir".
+
+    teknologi:" html, bootstrap
+    teknik:" typography, images.
+
+46. "contact rainy city" – form kontak bertema "rainy cityscape" (efek tetesan hujan, palet biru abu).
+
+    teknologi:" html, tailwind
+    teknik:" form validation.
+
+47. "landing candy saas" – landing saas bertema "candy pastel" (warna permen, tipografi playful).
+
+    teknologi:" html, bootstrap
+    teknik:" pricing & faq sections.
+
+48. "portfolio indigo minimal" – portfolio bertema "indigo modern minimal".
+
+    teknologi:" html, tailwind
+    teknik:" responsive columns.
+
+49. "auth jungle modal" – modal login/register bertema "amazon jungle".
+
+    teknologi:" html, bootstrap
+    teknik:" modal accessibility.
+
+50. "newsletter coral sign-up" – form newsletter bertema "coral reef" (gradasi coral pink‑orange, icon coral).
+
+    teknologi:" html, tailwind
+    teknik:" form states, success/error.
+
+# 200 proyek revisi – bagian 2 (proyek 51–100) dengan tema ui super variatif
+
+"catatan umum:"
+
+* melanjutkan dari bagian 1, kini fokus ke "react simple" (51–75) dan "react advanced" (76–100).
+* tema ui lebih beragam: urban, futuristik, alam, budaya, retro, kuliner, wellness, dll.
+
+---
+
+## react simple (proyek 51–75)
+
+51. "counter zenflow" – aplikasi counter bertema "zen waterfall" (air terjun biru pastel, efek ripple).
+
+teknologi:" react
+teknik:" usestate, props drilling.
+
+52. "todo bamboo" – to-do list bertema "bamboo forest" (hijau lembut, ilustrasi batang bambu).
+
+teknologi:" react
+teknik:" lifting state, filter task.
+
+53. "quote mosaic" – generator kutipan bertema "mosaic art" (pattern warna-warni, efek animasi grid).
+
+teknologi:" react
+teknik:" fetch api, loading/error state.
+
+54. "movie finder neon" – pencari film bertema "tokyo neon district" (magenta-biru neon, poster besar).
+
+teknologi:" react
+teknik:" debounce input, pagination.
+
+55. "weather mistylake" – cuaca real-time bertema "misty lake" (gradasi kabut, ikon air).
+
+teknologi:" react
+teknik:" conditional render, api fetch.
+
+56. "palette artisan" – pembuat palet warna bertema "artisan studio" (tekstur kanvas, efek cat air).
+
+teknologi:" react
+teknik:" localstorage, clipboard.
+
+57. "notes origami" – catatan markdown bertema "origami minimal" (folded paper background).
+
+teknologi:" react
+teknik:" controlled inputs, previewer.
+
+58. "expense tracker retrobank" – pelacak keuangan bertema "retro bank 1960s" (warna hijau mint, font klasik).
+
+teknologi:" react
+teknik:" derived state, mini chart.
+
+59. "pokedex pixel" – pokedex bertema "pixel 8-bit" (sprite pokemon, font arcade).
+
+teknologi:" react
+teknik:" routing dasar, infinite scroll.
+
+60. "recipe finder farmhouse" – cari resep bertema "farm house kitchen" (ikon kayu rustic).
+
+teknologi:" react
+teknik:" query params, skeleton ui.
+
+61. "image gallery glass" – galeri foto bertema "glassmorphism minimal".
+
+teknologi:" react
+teknik:" portals, keyboard nav.
+
+62. "countdown sunset" – hitung mundur bertema "sunset tropical" (gradasi oranye-ungu).
+
+teknologi:" react
+teknik:" useeffect interval, cleanup.
+
+63. "markdown espresso" – editor markdown bertema "espresso café" (palet coklat kopi, icon bean).
+
+teknologi:" react
+teknik:" two-way binding.
+
+64. "currency arctic" – konverter kurs bertema "arctic blue ice".
+
+teknologi:" react
+teknik:" custom hook fetch.
+
+65. "kanban urban loft" – kanban board bertema "industrial loft" (tekstur beton, warna abu modern).
+
+teknologi:" react
+teknik:" dnd lib, controlled list.
+
+66. "pomodoro garden" – timer fokus bertema "botanical garden" (hijau segar, ilustrasi tanaman).
+
+teknologi:" react
+teknik:" usereducer dasar.
+
+67. "shopping cart candypop" – keranjang belanja bertema "candy pop pastel" (pink biru permen).
+
+teknologi:" react
+teknik:" context api untuk cart.
+
+68. "auth ocean breeze" – form login bertema "ocean breeze" (biru laut lembut, animasi ombak).
+
+teknologi:" react
+teknik:" form validation, context auth mock.
+
+69. "music player disco" – pemutar musik bertema "70s disco ball" (glitter background, font retro).
+
+teknologi:" react
+teknik:" audio element control.
+
+70. "blog router antique" – blog dengan routing bertema "antique library" (palet coklat tua, ilustrasi buku).
+
+teknologi:" react + react router
+teknik:" nested routes.
+
+71. "photo collage bohemian" – kolase foto bertema "bohemian pattern" (warna earth tone, motif tribal).
+
+teknologi:" react
+teknik:" masonry layout.
+
+72. "meditation timer dawn" – timer meditasi bertema "sunrise pastel".
+
+teknologi:" react
+teknik:" hooks untuk interval dan sound.
+
+73. "travel wishlist alpine" – daftar destinasi bertema "alpine mountain" (ilustrasi salju, palet dingin).
+
+teknologi:" react
+teknik:" state list, filter search.
+
+74. "event planner fiesta" – perencana acara bertema "spanish fiesta" (warna merah-oranye meriah).
+
+teknologi:" react
+teknik:" form multi-step, localstorage.
+
+75. "memory game candyretro" – permainan memory bertema "candy retro arcade".
+
+teknologi:" react
+teknik:" state game, shuffle algoritma.
+
+---
+
+## react advanced (proyek 76–100)
+
+76. "theme switcher auroranight" – pengaturan tema bertema "aurora night sky".
+
+teknologi:" react, context api
+teknik:" global theme toggle.
+
+77. "redux shopping mall" – keranjang belanja bertema "luxury mall" (tema marble gold).
+
+teknologi:" react, redux toolkit
+teknik:" slice, selector memoized.
+
+78. "blog cms tropical" – cms dummy bertema "tropical rainforest".
+
+teknologi:" react
+teknik:" custom hooks, optimistic ui.
+
+79. "react query metro" – data fetcher bertema "metro subway" (palet warna signage subway).
+
+teknologi:" react query
+teknik:" caching, refetch, staletime.
+
+80. "infinite scroll desert" – feed endless bertema "sahara desert" (gradasi pasir, efek panas).
+
+teknologi:" react
+teknik:" intersectionobserver.
+
+81. "charts dashboard crystalblue" – dashboard kpi bertema "crystal blue glass".
+
+teknologi:" react, chart.js/recharts
+teknik:" data shaping, tooltip.
+
+82. "form wizard retrowave" – multi-step form bertema "retrowave purple neon".
+
+teknologi:" react, react hook form
+teknik:" resolver yup/zod.
+
+83. "file uploader origamisky" – upload file bertema "origami sky paper".
+
+teknologi:" react
+teknik:" drag & drop, previews.
+
+84. "auth flow noircity" – alur login bertema "noir city night".
+
+teknologi:" react, router
+teknik:" protected routes.
+
+85. "websocket chat festival" – chat realtime bertema "music festival glow".
+
+teknologi:" react
+teknik:" socket client, message queue.
+
+86. "accessibility audit zen" – audit aksesibilitas bertema "zen minimal pastel".
+
+teknologi:" react
+teknik:" aria roles, keyboard nav.
+
+87. "performance profiler chrome" – profiling performa bertema "chrome devtools style".
+
+teknologi:" react
+teknik:" memo, usememo, usecallback.
+
+88. "react i18n globalfest" – multi bahasa bertema "world festival" (ikon bendera dunia).
+
+teknologi:" react, i18next
+teknik:" namespaces, lazy load.
+
+89. "data grid skyline" – data grid bertema "city skyline" (gradient senja kota).
+
+teknologi:" react, react-window
+teknik:" windowing, sorting, filtering.
+
+90. "component library clay" – design system bertema "handmade clay".
+
+teknologi:" react
+teknik:" compound components, theming.
+
+91. "state machines oceandeep" – state machine bertema "deep ocean blue".
+
+teknologi:" react, xstate
+teknik:" finite state machine, guards.
+
+92. "drag builder bauhaus" – layout builder bertema "bauhaus geometric".
+
+teknologi:" react, dnd-kit
+teknik:" sensors, collision detection.
+
+93. "offline first alpine" – offline caching bertema "alpine snow".
+
+teknologi:" react, workbox
+teknik:" service worker, indexeddb.
+
+94. "testing react arcade" – unit test bertema "arcade retro".
+
+teknologi:" vitest/jest, testing library
+teknik:" mocking, coverage.
+
+95. "animation bohoflow" – motion ui bertema "bohemian flow pastel".
+
+teknologi:" framer motion
+teknik:" variants, gestures, layout.
+
+96. "graph filter graffiti" – filter data bertema "urban graffiti".
+
+teknologi:" react
+teknik:" data transform, custom hook.
+
+97. "audio visualizer neonbeat" – visualisasi audio bertema "neon beat club".
+
+teknologi:" react, canvas/webaudio
+teknik:" analyser node, canvas draw.
+
+98. "emoji picker manga" – picker emoji bertema "manga pop" (ilustrasi chibi, font comic).
+
+teknologi:" react
+teknik:" keyboard nav, virtual list.
+
+99. "timeline vintagevinyl" – timeline events bertema "vintage vinyl records".
+
+teknologi:" react
+teknik:" scroll snap, custom hooks.
+
+100. "heatmap jungle" – visualisasi heatmap bertema "amazon jungle".
+
+teknologi:" react, d3.js
+teknik:" data scaling, color interpolation.
+
+---
+
+"lanjutan"
+bagian berikutnya (proyek 101–150) akan mencakup "next.js + node/express/mongo" dengan tema ui yang lebih variatif: teknologi futuristik, budaya dunia, retro mix, dan nature-inspired.
+
+# 200 proyek revisi – bagian 3 (proyek 101–150) dengan brandable name & tema ui variatif
+
+"catatan umum:"
+
+* fokus pada "next.js" dan "node/express/mongo".
+* judul proyek berupa "brandable name" seperti nama produk/startup.
+* tema ui sangat bervariasi, disesuaikan dengan konteks aplikasi.
+
+---
+
+## next.js projects (proyek 101–120)
+
+101. "nordiclake journal" – blog statis bertema "nordic lake minimal", menonjolkan ketenangan alam.
+
+teknologi:" next.js, mdx
+teknik:" getstaticprops, dynamic routes.
+
+102. "urbanglass market" – e-commerce mock bertema "urban glassmorphism" dengan efek kaca modern.
+
+teknologi:" next.js
+teknik:" getserversideprops, caching header.
+
+103. "mangapop gallery" – optimalisasi gambar bertema "manga pop art" penuh ilustrasi komik.
+
+teknologi:" next.js
+teknik:" <image>, custom loader.
+
+104. "carnivalapi hub" – api routes bertema "colorful carnival" penuh warna ceria.
+
+teknologi:" next.js api routes
+teknik:" request handling, middleware.
+
+105. "safarisunset isr" – demo incremental static regeneration dengan tema "african safari sunset".
+
+teknologi:" next.js
+teknik:" revalidate, fallback pages.
+
+106. "bambooauth" – sistem autentikasi bertema "bamboo forest calm" yang menenangkan.
+
+teknologi:" nextauth.js
+teknik:" credentials/jwt, protected pages.
+
+107. "worldfest portal" – situs multi bahasa bertema "world festival flags".
+
+teknologi:" next.js
+teknik:" next-i18next, locale routing.
+
+108. "retrowave cms" – frontend headless cms bertema "retrowave neon" berkesan futuristik.
+
+teknologi:" next.js, headless cms mock
+teknik:" ssg + client hydration.
+
+109. "crystalseo toolkit" – toolkit seo bertema "crystal clear ui".
+
+teknologi:" next.js
+teknik:" metadata api, dynamic sitemap.
+
+110. "arabianforms" – server actions form bertema "arabian night desert".
+
+teknologi:" next.js
+teknik:" server/client components, actions.
+
+111. "farmhouse folio" – portfolio bertema "rustic farmhouse" dengan gaya pedesaan hangat.
+
+teknologi:" next.js
+teknik:" static generation, dynamic content.
+
+112. "bauhaus pixels" – galeri seni bertema "bauhaus geometry" penuh geometri berani.
+
+teknologi:" next.js
+teknik:" image optimization, masonry layout.
+
+113. "zengarden landing" – landing page bertema "zen garden minimal".
+
+teknologi:" next.js
+teknik:" ssg, custom head.
+
+114. "arcticblue pricing" – pricing page bertema "arctic blue ice".
+
+teknologi:" next.js
+teknik:" responsive pricing table.
+
+115. "cybergrid dashboard" – dashboard bertema "cyberpunk neon city" dengan efek neon futuristik.
+
+teknologi:" next.js
+teknik:" ssr data, chart integration.
+
+116. "pixelarcade blog" – blog bertema "pixel arcade retro" dengan sprite animasi.
+
+teknologi:" next.js
+teknik:" markdown rendering, isr.
+
+117. "indieframe" – portfolio film bertema "indie film noir".
+
+teknologi:" next.js
+teknik:" dynamic routes, image lightbox.
+
+118. "jungleevent" – event listing bertema "amazon jungle".
+
+teknologi:" next.js
+teknik:" api routes, filtering.
+
+119. "coralwave pwa" – progressive web app bertema "coral reef underwater".
+
+teknologi:" next.js, workbox
+teknik:" offline caching, manifest.
+
+120. "streetwear storefront" – storefront bertema "streetwear fashion" bergaya urban trendi.
+
+teknologi:" next.js
+teknik:" server actions, ssr cache.
+
+---
+
+## node/express/mongo projects (proyek 121–150)
+
+121. "zennote api" – rest api catatan bertema "zen minimalist".
+
+teknologi:" node.js, express, mongodb
+teknik:" mvc, mongoose.
+
+122. "glasswave auth" – auth jwt bertema "glasswave futuristic".
+
+teknologi:" node.js, express, mongodb
+teknik:" jwt, refresh token.
+
+123. "retroshort" – url shortener bertema "retro 80s arcade".
+
+teknologi:" node.js, express, mongodb
+teknik:" hashing, redirect.
+
+124. "seafoam upload" – file upload service bertema "seafoam green".
+
+teknologi:" node.js, express
+teknik:" multer, streaming.
+
+125. "tropimail" – email api bertema "tropical island".
+
+teknologi:" node.js, express
+teknik:" nodemailer, templating.
+
+126. "neonbeat chat" – chat server bertema "neon beat club".
+
+teknologi:" node.js, socket.io
+teknik:" rooms, event broadcasting.
+
+127. "snowpeak limit" – rate limiter bertema "snow mountain".
+
+teknologi:" node.js, express
+teknik:" token bucket, middleware.
+
+128. "marblepay webhooks" – webhook pembayaran bertema "marble white gold".
+
+teknologi:" node.js, express
+teknik:" signature verify, idempotency.
+
+129. "vintagelogger" – logging metrics bertema "vintage terminal green".
+
+teknologi:" node.js
+teknik:" winston/pino, morgan.
+
+130. "jungletoggle" – feature flag server bertema "jungle vine".
+
+teknologi:" node.js, mongodb
+teknik:" toggle fitur, tenant rules.
+
+131. "skylineguard" – role-based access control bertema "city skyline".
+
+teknologi:" node.js, express, mongodb
+teknik:" roles/permissions, guards.
+
+132. "saharacron" – cron jobs service bertema "sahara desert".
+
+teknologi:" node.js, node-cron
+teknik:" schedules, retries.
+
+133. "carneliansearch" – search api bertema "carnelian red".
+
+teknologi:" node.js, mongodb
+teknik:" text index, pagination.
+
+134. "crystalresize" – image processing api bertema "crystal glacier".
+
+teknologi:" node.js, sharp
+teknik:" streams, cache.
+
+135. "cafeblog backend" – blog backend bertema "european café".
+
+teknologi:" node.js, express, mongodb
+teknik:" rest design, populate.
+
+136. "origamitenant" – multi-tenant api bertema "origami paper white".
+
+teknologi:" node.js, mongodb
+teknik:" tenant isolation, indexes.
+
+137. "neonmetric" – feature analytics bertema "neon data grid".
+
+teknologi:" node.js, express, mongodb
+teknik:" event tracking, batch insert.
+
+138. "pixelshare" – file sharing api bertema "pixel grid retro".
+
+teknologi:" node.js, express
+teknik:" signed urls, ttl.
+
+139. "coralnotify" – notification service bertema "coral reef orange".
+
+teknologi:" node.js, bull queue
+teknik:" job queues, retries.
+
+140. "alpinegraph" – graphql server bertema "alpine snow blue".
+
+teknologi:" node.js, apollo server
+teknik:" queries/mutations, context.
+
+141. "jazzstream" – realtime dashboard bertema "smooth jazz lounge".
+
+teknologi:" node.js, socket.io
+teknik:" live charts, event emit.
+
+142. "retroauth micro" – auth microservice bertema "retrowave magenta".
+
+teknologi:" node.js, express, mongodb
+teknik:" microservices pattern, jwt.
+
+143. "mangasearch" – mini search engine bertema "manga comic".
+
+teknologi:" node.js, mongodb
+teknik:" full-text search, ranking.
+
+144. "glassgallery" – api galeri gambar bertema "glass minimal".
+
+teknologi:" node.js, express
+teknik:" upload, resize, serve.
+
+145. "bambooblog" – microservice blog bertema "bamboo green".
+
+teknologi:" node.js, express, mongodb
+teknik:" event sourcing, cqrs sederhana.
+
+146. "nightcrystal metrics" – metrics dashboard bertema "crystal night sky".
+
+teknologi:" node.js, socket.io
+teknik:" realtime metrics, chart.
+
+147. "tropicdn" – image cdn bertema "tropical lagoon".
+
+teknologi:" node.js, express
+teknik:" cache header, streaming.
+
+148. "vinylbus" – event bus bertema "vintage vinyl records".
+
+teknologi:" node.js, rabbitmq/nats
+teknik:" publish/subscribe, event-driven.
+
+149. "arcticzip" – file compression service bertema "arctic glacier".
+
+teknologi:" node.js
+teknik:" streams, zlib.
+
+150. "cybergate api" – api gateway bertema "cyber grid neon".
+
+teknologi:" node.js, express
+teknik:" rate limit, service proxy.
+
+---
+
+"lanjutan"
+bagian berikutnya (proyek 151–200) akan mencakup "full stack dan react native" dengan brandable name dan tema ui yang paling variatif.
+
+
+# 200 proyek revisi – bagian 4 (proyek 151–200) dengan brandable name & tema ui variatif
+
+"catatan umum:"
+
+* fokus pada "full stack" dan "react native".
+* judul proyek berupa "brandable name" seperti nama produk/startup.
+* tema ui sangat bervariasi: futuristik, natural, retro, budaya dunia, dll.
+
+---
+
+## full stack & react native projects (proyek 151–200)
+
+151. "orbitsocial" – platform sosial mini dengan tema "cosmic minimal futuristic".
+
+teknologi:" mern stack
+teknik:" jwt auth, image upload, pagination.
+
+152. "stripecart" – e-commerce lengkap bertema "modern pastel boutique".
+
+teknologi:" mern, stripe
+teknik:" cart, checkout, webhooks.
+
+153. "jobsphere" – job board pern bertema "urban skyline professional".
+
+teknologi:" postgresql, express, react, node
+teknik:" sql joins, pagination.
+
+154. "prismapress" – blog cms next.js + prisma bertema "minimal clay".
+
+teknologi:" next.js, prisma, postgresql
+teknik:" orm schema, isr/ssg.
+
+155. "apollonotes" – crud artikel graphql bertema "neo-brutalism color pop".
+
+teknologi:" node, apollo server, react apollo
+teknik:" cache policies, fragments.
+
+156. "chatnova" – chat realtime bertema "aurora neon gradient".
+
+teknologi:" node, socket.io, react, mongo
+teknik:" typing indicators, presence.
+
+157. "streambox" – video streaming platform bertema "cinematic dark glass".
+
+teknologi:" node, aws s3 (mock), react
+teknik:" range requests, hls.
+
+158. "multiorg saas" – multi-tenant saas starter bertema "corporate blue modern".
+
+teknologi:" next.js, planetscale/mysql, prisma
+teknik:" org/user roles, billing mock.
+
+159. "tasksync" – react native todo sync bertema "zen garden mobile".
+
+teknologi:" react native, expo, firebase
+teknik:" auth, realtime db, offline.
+
+160. "expenseflow" – react native expense tracker bertema "gradient mint finance".
+
+teknologi:" react native, sqlite
+teknik:" local db, charts.
+
+161. "shopstripe" – react native shop dengan stripe bertema "pop art retail".
+
+teknologi:" react native, expo, stripe
+teknik:" checkout, webhooks server.
+
+162. "fitjourney" – fitness tracker bertema "active gradient sunrise".
+
+teknologi:" mern + react native
+teknik:" goals, reminders, sync.
+
+163. "hotelease" – sistem booking hotel bertema "luxury minimal gold".
+
+teknologi:" mern
+teknik:" availability, calendar api, payments.
+
+164. "recipeshare" – pwa berbagi resep bertema "farm-to-table organic".
+
+teknologi:" next.js, mongodb
+teknik:" pwa offline, image optimize.
+
+165. "collabdocs" – realtime document collaboration bertema "glass office modern".
+
+teknologi:" node, websocket, react
+teknik:" crdt/ot sederhana, presence.
+
+166. "calllink" – video call app bertema "minimal sky blue".
+
+teknologi:" webrtc, node, react
+teknik:" stun/turn (mock), signaling.
+
+167. "artai studio" – ai image generator bertema "digital art space".
+
+teknologi:" next.js, openai/stable diffusion api
+teknik:" queue, rate limit, gallery.
+
+168. "cryptopulse" – crypto price tracker bertema "dark neon fintech".
+
+teknologi:" next.js, graphql api
+teknik:" subscriptions, caching.
+
+169. "tunestream" – music streaming clone bertema "indie music lounge".
+
+teknologi:" node, react, spotify api (mock)
+teknik:" oauth (mock), playback.
+
+170. "multilingua blog" – blog multibahasa bertema "world culture mix".
+
+teknologi:" next.js, i18n, cms headless
+teknik:" locale routing, isr.
+
+171. "iotdash" – iot dashboard bertema "industrial steel minimal".
+
+teknologi:" mqtt, node, react
+teknik:" realtime charts, topics.
+
+172. "tickethive" – sistem tiket event bertema "honeycomb gradient".
+
+teknologi:" pern, stripe
+teknik:" seat map, qr code, webhooks.
+
+173. "learnspace" – online learning platform bertema "clean academic blue".
+
+teknologi:" next.js, prisma, postgresql
+teknik:" role guru/siswa, progress tracking.
+
+174. "forumconnect" – forum app bertema "classic web 2.0 revival".
+
+teknologi:" mern
+teknik:" vote, moderation, reports.
+
+175. "microcart" – e-commerce microservices bertema "modern retail grid".
+
+teknologi:" node, docker, nats/rabbitmq
+teknik:" event-driven, saga.
+
+176. "lambdablog" – serverless blog bertema "minimal arctic white".
+
+teknologi:" next.js, serverless functions
+teknik:" edge caching, cold start mitigasi.
+
+177. "photospark" – photo sharing react native bertema "color splash gradient".
+
+teknologi:" react native, firebase
+teknik:" storage, security rules.
+
+178. "heartmatch" – dating app clone bertema "romantic pastel pink".
+
+teknologi:" react native, node, mongo
+teknik:" swipe gestures, matches, chat.
+
+179. "kanbanpro" – kanban tim bertema "productivity minimal blue".
+
+teknologi:" mern
+teknik:" drag & drop, audit log.
+
+180. "promptly" – chatgpt client bertema "clean ai gradient".
+
+teknologi:" next.js, api ai (mock)
+teknik:" streaming responses, rate limit.
+
+181. "findash" – finance dashboard bertema "dark crystal charts".
+
+teknologi:" mern, charting lib
+teknik:" aggregations, export.
+
+182. "ridewave" – ride sharing mini-uber bertema "ocean blue map".
+
+teknologi:" react native, maps sdk, node
+teknik:" geocoding, fare calc.
+
+183. "talentai" – job matching ai bertema "futuristic gradient glow".
+
+teknologi:" next.js, python api (mock)
+teknik:" ranking, embeddings (mock).
+
+184. "stockwise" – inventory management system bertema "industrial grey grid".
+
+teknologi:" pern
+teknik:" acid, laporan transaksi.
+
+185. "votechain" – e-voting platform bertema "blockchain dark mode".
+
+teknologi:" react, node, blockchain (testnet/mock)
+teknik:" wallet connect (mock), auditability.
+
+186. "fundflow" – crowdfunding app bertema "gradient aqua finance".
+
+teknologi:" next.js, ethereum (mock)/stripe
+teknik:" smart contract (mock), escrow.
+
+187. "adminsphere" – blog cms + admin panel bertema "corporate steel blue".
+
+teknologi:" mern
+teknik:" wysiwyg, roles, moderation.
+
+188. "podcloud" – podcast hosting platform bertema "cloud gradient purple".
+
+teknologi:" next.js, s3 (mock)
+teknik:" rss 2.0, audio transcoding (mock).
+
+189. "whiteboardlive" – realtime whiteboard bertema "clean sketch minimal".
+
+teknologi:" react, canvas, webrtc/websocket
+teknik:" drawing sync, cursors.
+
+190. "voicelink" – voice chat app bertema "soft gradient mint".
+
+teknologi:" react native/react, webrtc
+teknik:" audio rooms, push to talk.
+
+191. "healthmate" – health tracker bertema "wellness pastel calm".
+
+teknologi:" next.js, supabase
+teknik:" row level security, charts.
+
+192. "dineeasy" – restaurant ordering system bertema "modern foodie palette".
+
+teknologi:" mern, stripe
+teknik:" realtime order status, receipts.
+
+193. "tripplanner" – travel planner bertema "adventure earth tones".
+
+teknologi:" next.js, google maps api
+teknik:" places, route optimization (mock).
+
+194. "interviewai" – ai interview prep bertema "professional gradient steel".
+
+teknologi:" next.js, ai api (mock)
+teknik:" prompt templates, scoring.
+
+195. "soundcollab" – music collaboration platform bertema "studio dark neon".
+
+teknologi:" node, react, webrtc
+teknik:" latency mgmt, file sessions.
+
+196. "smarthive" – smart home dashboard bertema "honeycomb yellow black".
+
+teknologi:" react native/react, mqtt/ws
+teknik:" topics, device control.
+
+197. "librashelf" – e-library system bertema "calm pastel library".
+
+teknologi:" pern + prisma
+teknik:" full-text search, lending rules.
+
+198. "arshopper" – ar shopping demo bertema "ar futuristic white".
+
+teknologi:" react native (expo + ar), node (mock)
+teknik:" 3d models, camera anchors.
+
+199. "coursemart" – video course marketplace bertema "elegant dark gradient".
+
+teknologi:" next.js, prisma, postgresql, stripe
+teknik:" multi-role, payouts (mock), reviews.
+
+200. "omniapp" – super app container bertema "colorful modular ui".
+
+teknologi:" react native, micro-frontend, node
+teknik:" module federation, sso mock, config-driven routing.
+
+
+1. "Zen Tasker" – Todo List Interaktif Bertema "Japanese Zen Garden" 
+2. "Aurora Slider" – Carousel Gambar Bertema "Nordic Aurora"
+3. "Rainforest Weather" – Widget Cuaca Dummy Bertema "Hutan Tropis" 
+4. "Retrocalc 80s" – Kalkulator Bertema "Arcade Retro Neon" 
+5. "Quiz Carnival" – Aplikasi Kuis Bertema "Festival Karnaval" 
+6. "Countdown Sakura" – Countdown Peluncuran Event Bertema "Bunga Sakura Jepang" 
+7. "Modal Noir" – Modal Popup Bertema "Film Noir" 
+8. "Drag Dune Gallery" – Galeri Drag & Drop Bertema "Padang Pasir Dune" 
+9. "Markdown Streetart" – Previewer Markdown Bertema "Graffiti Street Art" .
+10. "Tip Barista" – Kalkulator Tip Bertema "Kedai Kopi Modern" .
+11. "Currency Safari" – Konversi Mata Uang Dummy Bertema "African Safari" .   
+12. "Sticky Ocean Notes" – Catatan Tempel Bertema "Lautan Tropis" .
+13. "Pomodoro Bonsai" – Timer Fokus Bertema "Taman Bonsai Minimalist".
+14. "Unit Converter Bauhaus" – Konverter Satuan Bertema "Bauhaus Modernist" .
+15. "Color Picker Vaporwave" – Color Picker Bertema "Vaporwave Pastel" .
+16. "Expense Tracker Farmer" – Pelacak Pengeluaran Bertema "Farmers Market" .
+17. "Recipe Finder K?Pop" – Pencari Resep  Bertema "K?Pop Candy Color" .
+18. "Shortcut Cyberpunk" – Overlay Shortcut Keyboard Bertema "Cyberpunk City" .
+19. "Lazyload Arctic" – Lazy Loading Gambar Bertema "Arctic Glacier" .
+20. "Form Validator Steampunk" – Validasi Form Bertema "Steampunk Brass" .
+21. "Audio Jazz Lounge" – Pemutar Musik Lokal Bertema "Jazz Lounge 1950s" .
+22. "Memory Pixelart" – Permainan Memory Bertema "8?Bit Pixel Arcade".
+23. "Tic Tac Sushi" – Tic Tac Toe Bertema "Sushi Bar" .
+24. "Watchlist Cinema Noir" – Daftar Film Favorit Bertema "Classic Cinema" .
+25. "Gif Festival Search" – Pencarian Gif Dummy Bertema "Music Festival" .
+26. "Clipboard Origami" – Manajer Clipboard Bertema "Origami Jepang" .
+27. "Password Glacier" – Generator Password Bertema "Ice Glacier Blue".
+28. "News Desert Reader" – Pembaca Berita Json Bertema "Desert Mirage" .
+29. "Kanban Neon Jungle" – Kanban Board Lokal Bertema "Neon Rainforest".
+30. "Qr Carnival Glow" – Generator Qr Code Bertema "Street Carnival Neon".
+31. "Tailwind Aurora Landing" – Landing Page Modern Bertema "Aurora Sky" .
+32. "Bootstrap Café Blog" – Blog Multi Kolom Bertema "European Café" .
+33. "Minimalist Navbar Glass" – Responsive Navbar Bertema "Glassmorphism Minimalist".
+34. "Pricing Sunset" – Pricing Table Bertema "Sunset Beach" .
+35. "Login Nordic Ice" – Form Login Bertema "Nordic Ice Blue".
+36. "Dashboard Cyber Grid" – Dashboard Skeleton Bertema "Cyber Grid Neon".
+37. "Product Cards Artdeco" – Kartu Produk Bertema "Art Deco Glam" .
+38. "Timeline Vintage" – Progress Steps Bertema "Vintage Newspaper" .
+39. "Testimonial Tropical" – Slider Testimoni Bertema "Tropical Island" .
+40. "Admin Table Monochrome" – Tabel Admin Bertema "Monochrome Elegant".
+41. "Email Retro Stamp" – Template Email Bertema "Retro Postal Stamp".
+42. "Product Detail Zen Clay" – Halaman Produk Bertema "Japanese Clay Minimal".
+43. "Checkout Pop Art" – Stepper Checkout Bertema "Pop Art Comic" .
+44. "Analytics Crystal" – Kpi Card Bertema "Crystal Glass" .
+45. "Blog Noir Page" – Halaman Artikel Bertema "Paris Midnight Noir".
+46. "Contact Rainy City" – Form Kontak Bertema "Rainy Cityscape" .
+47. "Landing Candy Saas" – Landing Saas Bertema "Candy Pastel" .
+48. "Portfolio Indigo Minimal" – Portfolio Bertema "Indigo Modern Minimal".
+49. "Auth Jungle Modal" – Modal Login/Register Bertema "Amazon Jungle".
+50. "Newsletter Coral Sign-up" – Form Newsletter Bertema "Coral Reef" .
+51. "Counter Zenflow" – Aplikasi Counter Bertema "Zen Waterfall" .
+52. "Todo Bamboo" – To-do List Bertema "Bamboo Forest" .
+53. "Quote Mosaic" – Generator Kutipan Bertema "Mosaic Art" .
+54. "Movie Finder Neon" – Pencari Film Bertema "Tokyo Neon District" .
+55. "Weather Mistylake" – Cuaca Real-time Bertema "Misty Lake" .
+56. "Palette Artisan" – Pembuat Palet Warna Bertema "Artisan Studio" .
+57. "Notes Origami" – Catatan Markdown Bertema "Origami Minimal" .
+58. "Expense Tracker Retrobank" – Pelacak Keuangan Bertema "Retro Bank 1960s" .
+59. "Pokedex Pixel" – Pokedex Bertema "Pixel 8-bit" .
+60. "Recipe Finder Farmhouse" – Cari Resep Bertema "Farm House Kitchen" .
+61. "Image Gallery Glass" – Galeri Foto Bertema "Glassmorphism Minimal".
+62. "Countdown Sunset" – Hitung Mundur Bertema "Sunset Tropical" .
+63. "Markdown Espresso" – Editor Markdown Bertema "Espresso Café" .
+64. "Currency Arctic" – Konverter Kurs Bertema "Arctic Blue Ice".
+65. "Kanban Urban Loft" – Kanban Board Bertema "Industrial Loft" .
+66. "Pomodoro Garden" – Timer Fokus Bertema "Botanical Garden" .
+67. "Shopping Cart Candypop" – Keranjang Belanja Bertema "Candy Pop Pastel" .
+68. "Auth Ocean Breeze" – Form Login Bertema "Ocean Breeze" .
+69. "Music Player Disco" – Pemutar Musik Bertema "70s Disco Ball" .
+70. "Blog Router Antique" – Blog Dengan Routing Bertema "Antique Library" .
+71. "Photo Collage Bohemian" – Kolase Foto Bertema "Bohemian Pattern" .
+72. "Meditation Timer Dawn" – Timer Meditasi Bertema "Sunrise Pastel".
+73. "Travel Wishlist Alpine" – Daftar Destinasi Bertema "Alpine Mountain" .
+74. "Event Planner Fiesta" – Perencana Acara Bertema "Spanish Fiesta" .
+75. "Memory Game Candyretro" – Permainan Memory Bertema "Candy Retro Arcade".
+76. "Theme Switcher Auroranight" – Pengaturan Tema Bertema "Aurora Night Sky".
+77. "Redux Shopping Mall" – Keranjang Belanja Bertema "Luxury Mall" .
+78. "Blog Cms Tropical" – Cms Dummy Bertema "Tropical Rainforest".
+79. "React Query Metro" – Data Fetcher Bertema "Metro Subway" .
+80. "Infinite Scroll Desert" – Feed Endless Bertema "Sahara Desert" .
+81. "Charts Dashboard Crystalblue" – Dashboard Kpi Bertema "Crystal Blue Glass".
+82. "Form Wizard Retrowave" – Multi-step Form Bertema "Retrowave Purple Neon".
+83. "File Uploader Origamisky" – Upload File Bertema "Origami Sky Paper".
+84. "Auth Flow Noircity" – Alur Login Bertema "Noir City Night".
+85. "Websocket Chat Festival" – Chat Realtime Bertema "Music Festival Glow".
+86. "Accessibility Audit Zen" – Audit Aksesibilitas Bertema "Zen Minimal Pastel".
+87. "Performance Profiler Chrome" – Profiling Performa Bertema "Chrome Devtools Style".
+88. "React I18n Globalfest" – Multi Bahasa Bertema "World Festival" .
+89. "Data Grid Skyline" – Data Grid Bertema "City Skyline" .
+90. "Component Library Clay" – Design System Bertema "Handmade Clay".
+91. "State Machines Oceandeep" – State Machine Bertema "Deep Ocean Blue".
+92. "Drag Builder Bauhaus" – Layout Builder Bertema "Bauhaus Geometric".
+93. "Offline First Alpine" – Offline Caching Bertema "Alpine Snow".
+94. "Testing React Arcade" – Unit Test Bertema "Arcade Retro".
+95. "Animation Bohoflow" – Motion Ui Bertema "Bohemian Flow Pastel".
+96. "Graph Filter Graffiti" – Filter Data Bertema "Urban Graffiti".
+97. "Audio Visualizer Neonbeat" – Visualisasi Audio Bertema "Neon Beat Club".
+98. "Emoji Picker Manga" – Picker Emoji Bertema "Manga Pop" .
+99. "Timeline Vintagevinyl" – Timeline Events Bertema "Vintage Vinyl Records".
+100. "Heatmap Jungle" – Visualisasi Heatmap Bertema "Amazon Jungle".
+101. "Nordiclake Journal" – Blog Statis Bertema "Nordic Lake Minimal", Menonjolkan Ketenangan Alam.
+102. "Urbanglass Market" – E-commerce Mock Bertema "Urban Glassmorphism" Dengan Efek Kaca Modern.
+103. "Mangapop Gallery" – Optimalisasi Gambar Bertema "Manga Pop Art" Penuh Ilustrasi Komik.
+104. "Carnivalapi Hub" – Api Routes Bertema "Colorful Carnival" Penuh Warna Ceria.
+105. "Safarisunset Isr" – Demo Incremental Static Regeneration Dengan Tema "African Safari Sunset".
+106. "Bambooauth" – Sistem Autentikasi Bertema "Bamboo Forest Calm" Yang Menenangkan.
+107. "Worldfest Portal" – Situs Multi Bahasa Bertema "World Festival Flags".
+108. "Retrowave Cms" – Frontend Headless Cms Bertema "Retrowave Neon" Berkesan Futuristik.
+109. "Crystalseo Toolkit" – Toolkit Seo Bertema "Crystal Clear Ui".
+110. "Arabianforms" – Server Actions Form Bertema "Arabian Night Desert".
+111. "Farmhouse Folio" – Portfolio Bertema "Rustic Farmhouse" Dengan Gaya Pedesaan Hangat.
+112. "Bauhaus Pixels" – Galeri Seni Bertema "Bauhaus Geometry" Penuh Geometri Berani.
+113. "Zengarden Landing" – Landing Page Bertema "Zen Garden Minimal".
+114. "Arcticblue Pricing" – Pricing Page Bertema "Arctic Blue Ice".
+115. "Cybergrid Dashboard" – Dashboard Bertema "Cyberpunk Neon City" Dengan Efek Neon Futuristik.
+116. "Pixelarcade Blog" – Blog Bertema "Pixel Arcade Retro" Dengan Sprite Animasi.
+117. "Indieframe" – Portfolio Film Bertema "Indie Film Noir".
+118. "Jungleevent" – Event Listing Bertema "Amazon Jungle".
+119. "Coralwave Pwa" – Progressive Web App Bertema "Coral Reef Underwater".
+120. "Streetwear Storefront" – Storefront Bertema "Streetwear Fashion" Bergaya Urban Trendi.
+121. "Zennote Api" – Rest Api Catatan Bertema "Zen Minimalist".
+122. "Glasswave Auth" – Auth Jwt Bertema "Glasswave Futuristic".
+123. "Retroshort" – Url Shortener Bertema "Retro 80s Arcade".
+124. "Seafoam Upload" – File Upload Service Bertema "Seafoam Green".
+125. "Tropimail" – Email Api Bertema "Tropical Island".
+126. "Neonbeat Chat" – Chat Server Bertema "Neon Beat Club".
+127. "Snowpeak Limit" – Rate Limiter Bertema "Snow Mountain".
+128. "Marblepay Webhooks" – Webhook Pembayaran Bertema "Marble White Gold".
+129. "Vintagelogger" – Logging Metrics Bertema "Vintage Terminal Green".
+130. "Jungletoggle" – Feature Flag Server Bertema "Jungle Vine".
+131. "Skylineguard" – Role-based Access Control Bertema "City Skyline".
+132. "Saharacron" – Cron Jobs Service Bertema "Sahara Desert".
+133. "Carneliansearch" – Search Api Bertema "Carnelian Red".
+134. "Crystalresize" – Image Processing Api Bertema "Crystal Glacier".
+135. "Cafeblog Backend" – Blog Backend Bertema "European Café".
+136. "Origamitenant" – Multi-tenant Api Bertema "Origami Paper White".
+137. "Neonmetric" – Feature Analytics Bertema "Neon Data Grid".
+138. "Pixelshare" – File Sharing Api Bertema "Pixel Grid Retro".
+139. "Coralnotify" – Notification Service Bertema "Coral Reef Orange".
+140. "Alpinegraph" – Graphql Server Bertema "Alpine Snow Blue".
+141. "Jazzstream" – Realtime Dashboard Bertema "Smooth Jazz Lounge".
+142. "Retroauth Micro" – Auth Microservice Bertema "Retrowave Magenta".
+143. "Mangasearch" – Mini Search Engine Bertema "Manga Comic".
+144. "Glassgallery" – Api Galeri Gambar Bertema "Glass Minimal".
+145. "Bambooblog" – Microservice Blog Bertema "Bamboo Green".
+146. "Nightcrystal Metrics" – Metrics Dashboard Bertema "Crystal Night Sky".
+147. "Tropicdn" – Image Cdn Bertema "Tropical Lagoon".
+148. "Vinylbus" – Event Bus Bertema "Vintage Vinyl Records".
+149. "Arcticzip" – File Compression Service Bertema "Arctic Glacier".
+150. "Cybergate Api" – Api Gateway Bertema "Cyber Grid Neon".
+151. "Orbitsocial" – Platform Sosial Mini Dengan Tema "Cosmic Minimal Futuristic".
+152. "Stripecart" – E-commerce Lengkap Bertema "Modern Pastel Boutique".
+153. "Jobsphere" – Job Board Pern Bertema "Urban Skyline Professional".
+154. "Prismapress" – Blog Cms Next.Js + Prisma Bertema "Minimal Clay".
+155. "Apollonotes" – Crud Artikel Graphql Bertema "Neo-brutalism Color Pop".
+156. "Chatnova" – Chat Realtime Bertema "Aurora Neon Gradient".
+157. "Streambox" – Video Streaming Platform Bertema "Cinematic Dark Glass".
+158. "Multiorg Saas" – Multi-tenant Saas Starter Bertema "Corporate Blue Modern".
+159. "Tasksync" – React Native Todo Sync Bertema "Zen Garden Mobile".
+160. "Expenseflow" – React Native Expense Tracker Bertema "Gradient Mint Finance".
+161. "Shopstripe" – React Native Shop Dengan Stripe Bertema "Pop Art Retail".
+162. "Fitjourney" – Fitness Tracker Bertema "Active Gradient Sunrise".
+163. "Hotelease" – Sistem Booking Hotel Bertema "Luxury Minimal Gold".
+164. "Recipeshare" – Pwa Berbagi Resep Bertema "Farm-to-table Organic".
+165. "Collabdocs" – Realtime Document Collaboration Bertema "Glass Office Modern".
+166. "Calllink" – Video Call App Bertema "Minimal Sky Blue".
+167. "Artai Studio" – Ai Image Generator Bertema "Digital Art Space".
+168. "Cryptopulse" – Crypto Price Tracker Bertema "Dark Neon Fintech".
+169. "Tunestream" – Music Streaming Clone Bertema "Indie Music Lounge".
+170. "Multilingua Blog" – Blog Multibahasa Bertema "World Culture Mix".
+171. "Iotdash" – Iot Dashboard Bertema "Industrial Steel Minimal".
+172. "Tickethive" – Sistem Tiket Event Bertema "Honeycomb Gradient".
+173. "Learnspace" – Online Learning Platform Bertema "Clean Academic Blue".
+174. "Forumconnect" – Forum App Bertema "Classic Web 2.0 Revival".
+175. "Microcart" – E-commerce Microservices Bertema "Modern Retail Grid".
+176. "Lambdablog" – Serverless Blog Bertema "Minimal Arctic White".
+177. "Photospark" – Photo Sharing React Native Bertema "Color Splash Gradient".
+178. "Heartmatch" – Dating App Clone Bertema "Romantic Pastel Pink".
+179. "Kanbanpro" – Kanban Tim Bertema "Productivity Minimal Blue".
+180. "Promptly" – Chatgpt Client Bertema "Clean Ai Gradient".
+181. "Findash" – Finance Dashboard Bertema "Dark Crystal Charts".
+182. "Ridewave" – Ride Sharing Mini-uber Bertema "Ocean Blue Map".
+183. "Talentai" – Job Matching Ai Bertema "Futuristic Gradient Glow".
+184. "Stockwise" – Inventory Management System Bertema "Industrial Grey Grid".
+185. "Votechain" – E-voting Platform Bertema "Blockchain Dark Mode".
+186. "Fundflow" – Crowdfunding App Bertema "Gradient Aqua Finance".
+187. "Adminsphere" – Blog Cms + Admin Panel Bertema "Corporate Steel Blue".
+188. "Podcloud" – Podcast Hosting Platform Bertema "Cloud Gradient Purple".
+189. "Whiteboardlive" – Realtime Whiteboard Bertema "Clean Sketch Minimal".
+190. "Voicelink" – Voice Chat App Bertema "Soft Gradient Mint".
+191. "Healthmate" – Health Tracker Bertema "Wellness Pastel Calm".
+192. "Dineeasy" – Restaurant Ordering System Bertema "Modern Foodie Palette".
+193. "Tripplanner" – Travel Planner Bertema "Adventure Earth Tones".
+194. "Interviewai" – Ai Interview Prep Bertema "Professional Gradient Steel".
+195. "Soundcollab" – Music Collaboration Platform Bertema "Studio Dark Neon".
+196. "Smarthive" – Smart Home Dashboard Bertema "Honeycomb Yellow Black".
+197. "Librashelf" – E-library System Bertema "Calm Pastel Library".
+198. "Arshopper" – Ar Shopping Demo Bertema "Ar Futuristic White".
+199. "Coursemart" – Video Course Marketplace Bertema "Elegant Dark Gradient".
+200. "Omniapp" – Super App Container Bertema "Colorful Modular Ui".
