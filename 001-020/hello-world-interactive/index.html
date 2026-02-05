@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World Interactive - Hari 1</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎉 Hello World Interactive</h1>
+            <p class="subtitle">Project JavaScript Hari Pertama</p>
+        </header>
+
+        <main>
+            <section class="welcome-section">
+                <h2>Selamat Datang!</h2>
+                <p id="greeting-message">Tekan tombol di bawah untuk memulai</p>
+            </section>
+
+            <section class="button-section">
+                <button id="btn-show-name" class="btn btn-primary">
+                    Tampilkan Nama Saya
+                </button>
+                
+                <button id="btn-ask-name" class="btn btn-secondary">
+                    Tanyakan Nama Anda
+                </button>
+                
+                <button id="btn-reset" class="btn btn-danger">
+                    Reset
+                </button>
+            </section>
+
+            <section class="output-section">
+                <div id="output-box" class="hidden output-box">
+                    <h3>Output:</h3>
+                    <p id="output-text"></p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Dibuat dengan ❤️ untuk belajar JavaScript</p>
+        </footer>
+    </div>
+
+    <!-- Load JavaScript modules in correct order -->
+    <script src="js/config.js"></script>
+    <script src="js/greetings.js"></script>
+    <script src="js/userInput.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
