@@ -1,7 +1,21 @@
 # Kurikulum Belajar Web Development: Fase 1
 ## Hari 1-100: Fundamental JavaScript & DOM Manipulation
 
----
+buatkan panduan dan file lengkap proyek di bawah ini, 
+judul 
+
+
+lengkapi code dengan banyak komentar untuk menjelaskan setiap baris code untuk belajar.
+sertakan pembahasan pelajaran teknik yang dibahas di atas, pembahasan level beginner, pakai bahasa awam.
+tambahkan tips trik industri terkait materi jika ada, tambahkan tanya jawab pendalaman materi.
+proyek jangan terlalu rumit, yang simple saja, fokuskan pelajaran teknik yang disebutkan diatas
+
+UI/UX standart profesional, designer grade.
+Terapkan modular programming, dan setiap file di tulis di masing-masing artifact agar mudah di copy.
+gunakan syntax code terbaru 2026, jangan pakai yang sudah deprecated.
+sertakan code bash touch mkdir untuk membuat struktur file.
+
+tambahkan artifact khusus berisi pembahasan kode proyek, code penting yang buat pemula bingung, mengapa code tersebut digunakan, apa logikanya, untuk apa dan mengapa.
 
 ## Minggu 1: Pengenalan JavaScript
 

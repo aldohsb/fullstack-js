@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Transformer - String Manipulation Tool</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 Text Transformer</h1>
+            <p class="subtitle">Master String Manipulation with JavaScript</p>
+        </header>
+
+        <main>
+            <!-- Input Section -->
+            <section class="input-section">
+                <label for="text-input">
+                    <span class="label-text">Enter Your Text:</span>
+                    <span class="char-counter" id="live-counter">0 characters</span>
+                </label>
+                <textarea 
+                    id="text-input" 
+                    placeholder="Type or paste your text here...&#10;Try it with multiple lines!&#10;Watch the magic happen! ✨"
+                    rows="8"
+                    spellcheck="false"
+                ></textarea>
+            </section>
+
+            <!-- Stats Section -->
+            <section class="stats-section">
+                <h2>📊 Text Statistics</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">🔤</div>
+                        <div class="stat-content">
+                            <div class="stat-value" id="char-count">0</div>
+                            <div class="stat-label">Characters</div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">📄</div>
+                        <div class="stat-content">
+                            <div class="stat-value" id="char-no-space">0</div>
+                            <div class="stat-label">Without Spaces</div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">📝</div>
+                        <div class="stat-content">
+                            <div class="stat-value" id="word-count">0</div>
+                            <div class="stat-label">Words</div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">📋</div>
+                        <div class="stat-content">
+                            <div class="stat-value" id="line-count">0</div>
+                            <div class="stat-label">Lines</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Transformation Buttons -->
+            <section class="transform-section">
+                <h2>🔄 Text Transformations</h2>
+                <div class="button-grid">
+                    <button class="btn btn-primary" id="btn-uppercase">
+                        <span class="btn-icon">⬆️</span>
+                        <span class="btn-text">UPPERCASE</span>
+                    </button>
+                    <button class="btn btn-secondary" id="btn-lowercase">
+                        <span class="btn-icon">⬇️</span>
+                        <span class="btn-text">lowercase</span>
+                    </button>
+                    <button class="btn btn-accent" id="btn-capitalize">
+                        <span class="btn-icon">🔠</span>
+                        <span class="btn-text">Capitalize Words</span>
+                    </button>
+                    <button class="btn btn-info" id="btn-reverse">
+                        <span class="btn-icon">↩️</span>
+                        <span class="btn-text">Reverse Text</span>
+                    </button>
+                    <button class="btn btn-success" id="btn-remove-spaces">
+                        <span class="btn-icon">🗜️</span>
+                        <span class="btn-text">Remove Extra Spaces</span>
+                    </button>
+                    <button class="btn btn-warning" id="btn-kebab-case">
+                        <span class="btn-icon">🔗</span>
+                        <span class="btn-text">kebab-case</span>
+                    </button>
+                    <button class="btn btn-purple" id="btn-snake-case">
+                        <span class="btn-icon">🐍</span>
+                        <span class="btn-text">snake_case</span>
+                    </button>
+                    <button class="btn btn-pink" id="btn-camel-case">
+                        <span class="btn-icon">🐫</span>
+                        <span class="btn-text">camelCase</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Output Section -->
+            <section class="output-section">
+                <div class="output-header">
+                    <h2>✨ Result</h2>
+                    <button class="btn-copy" id="btn-copy" title="Copy to clipboard">
+                        <span class="copy-icon">📋</span>
+                        <span class="copy-text">Copy</span>
+                    </button>
+                </div>
+                <textarea 
+                    id="text-output" 
+                    placeholder="Transformed text will appear here..."
+                    rows="8"
+                    readonly
+                ></textarea>
+            </section>
+
+            <!-- Utility Buttons -->
+            <section class="utility-section">
+                <button class="btn btn-danger" id="btn-clear">
+                    <span class="btn-icon">🗑️</span>
+                    <span class="btn-text">Clear All</span>
+                </button>
+                <button class="btn btn-secondary" id="btn-sample">
+                    <span class="btn-icon">💡</span>
+                    <span class="btn-text">Load Sample Text</span>
+                </button>
+            </section>
+        </main>
+
+        <footer>
+            <p>Made with ❤️ for mastering JavaScript String Manipulation</p>
+            <p class="footer-tip">💡 Tip: Try different text to see real-time statistics!</p>
+        </footer>
+    </div>
+
+    <!-- Load JavaScript modules in correct order -->
+    <script src="js/config.js"></script>
+    <script src="js/stringUtils.js"></script>
+    <script src="js/statsCalculator.js"></script>
+    <script src="js/transformers.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
